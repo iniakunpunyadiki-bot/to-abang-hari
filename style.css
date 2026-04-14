@@ -1,0 +1,126 @@
+/* Custom Properties */
+:root {
+    --mario-red: #E52521;
+    --mario-blue: #049CD8;
+    --mario-yellow: #FBD000;
+    --sky-blue: #5C94FC;
+    --grass-green: #43B047;
+    --brick: #C84C0C;
+}
+
+body {
+    margin: 0;
+    padding: 0;
+    background-color: var(--sky-blue);
+    font-family: 'Press Start 2P', cursive;
+    color: white;
+    text-align: center;
+    overflow-x: hidden;
+}
+
+/* Background Animation */
+.sky-bg {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(to bottom, #5C94FC 0%, #92b1f9 100%);
+    z-index: -1;
+}
+
+.top-bar {
+    background: #000;
+    padding: 15px;
+    font-size: 10px;
+    display: flex;
+    justify-content: space-around;
+    border-bottom: 4px solid #fff;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+.container {
+    max-width: 600px;
+    margin: 0 auto;
+    padding: 20px;
+}
+
+/* Header */
+.mario-banner {
+    background-color: var(--mario-red);
+    border: 6px solid #000;
+    padding: 20px;
+    margin: 30px 0;
+    box-shadow: 8px 8px 0px rgba(0,0,0,0.2);
+}
+
+h1 { font-size: 18px; line-height: 1.5; margin: 0; text-shadow: 3px 3px #000; }
+h2 { font-size: 14px; color: var(--mario-yellow); text-shadow: 2px 2px #000; }
+
+.intro-box {
+    background: rgba(0, 0, 0, 0.5);
+    padding: 20px;
+    border: 4px solid #fff;
+    font-size: 10px;
+    line-height: 1.8;
+    margin-bottom: 30px;
+}
+
+/* Cards Area */
+.power-up-grid {
+    display: grid;
+    gap: 20px;
+}
+
+.card {
+    background: #fff;
+    color: #000;
+    border: 4px solid #000;
+    padding: 15px;
+    text-align: left;
+    position: relative;
+    box-shadow: 6px 6px 0px rgba(0,0,0,0.1);
+}
+
+.card h3 { font-size: 12px; color: var(--mario-blue); margin-top: 0; }
+.card p { font-size: 9px; line-height: 1.6; margin-bottom: 0; }
+.star { position: absolute; top: 10px; right: 10px; font-size: 16px; }
+
+/* Footer & Interactivity */
+.final-message {
+    margin-top: 40px;
+    font-size: 11px;
+    line-height: 1.6;
+}
+
+.question-block {
+    width: 70px;
+    height: 70px;
+    background-color: var(--mario-yellow);
+    border: 4px solid #000;
+    margin: 30px auto;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 30px;
+    cursor: pointer;
+    position: relative;
+}
+
+.question-block:hover { transform: scale(1.1); }
+
+.coin-pop {
+    position: absolute;
+    top: -40px;
+    color: #fff;
+    font-size: 14px;
+    display: none;
+    animation: pop 0.6s ease-out;
+}
+
+@keyframes pop {
+    0% { transform: translateY(0); opacity: 1; }
+    100% { transform: translateY(-50px); opacity: 0; }
+}

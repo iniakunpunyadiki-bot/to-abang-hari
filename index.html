@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Level Up! Abang Hari</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <div class="sky-bg"></div>
+
+    <div class="top-bar">
+        <span>🪙 COINS: 999</span>
+        <span>⏰ LEVEL 18 ACTIVE</span>
+        <span>❤️ LIVES: 3</span>
+    </div>
+
+    <div class="container">
+        <header class="mario-banner">
+            <h1>HAPPY BIRTHDAY<br>ABANG HARI</h1>
+        </header>
+
+        <section class="level-title">
+            <h2>Level 18: The Adventure Begins</h2>
+        </section>
+
+        <div class="intro-box">
+            <p>Selamat Abang Hari! 🎉 Kamu sudah memasuki <strong>level selanjutnya</strong> yang dimana kamu akan menghadapi tantangan baru yang penuh kejutan. Tetap semangat! Level ini tergantung pada dirimu, perbanyak doa dan usaha agar semuanya berhasil! 💪✨</p>
+        </div>
+
+        <div class="power-up-grid">
+            <div class="card">
+                <span class="star">⭐</span>
+                <h3>POWER-UP #1</h3>
+                <p><strong>Panjang umur dan sehat selalu!</strong><br>Seperti Mario yang tak pernah kalah!</p>
+            </div>
+
+            <div class="card">
+                <span class="star">⭐</span>
+                <h3>POWER-UP #2</h3>
+                <p><strong>Cita-cita tercapai!</strong><br>Mengalahkan semua boss level!</p>
+            </div>
+
+            <div class="card">
+                <span class="star">⭐</span>
+                <h3>POWER-UP #3</h3>
+                <p><strong>Banyak uang!</strong><br>Kumpulkan semua golden coins! 🪙</p>
+            </div>
+
+            <div class="card">
+                <span class="star">⭐</span>
+                <h3>POWER-UP #4</h3>
+                <p><strong>Dikelilingi orang-orang baik!</strong><br>Princess Peach selalu di sisi!</p>
+            </div>
+        </div>
+
+        <footer class="final-message">
+            <p>Terima kasih sudah menjadi bagian dari perjalanan game yang menyenangkan ini, aku bangga kepadamu, <strong>Abang Hari!</strong> 🎮❤️</p>
+            
+            <div class="question-block" onclick="playJump()">
+                ?
+                <span id="coin-anim" class="coin-pop">+1UP</span>
+            </div>
+        </footer>
+    </div>
+
+    <script>
+        function playJump() {
+            const coin = document.getElementById('coin-anim');
+            coin.style.display = 'block';
+            setTimeout(() => { coin.style.display = 'none'; }, 600);
+        }
+    </script>
+</body>
+</html>
